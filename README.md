@@ -1,6 +1,6 @@
-# 陈啸宇 · Hilbert-1205
+# Hilbert-1205
 
-厦门大学信息与计算科学本科生（2023–2027），关注 **AI for Science、数值方法** 与 **可复现研究**。
+这里记录公开的复现实验与开源贡献，关注 **AI for Science、数值方法** 与 **可复现研究**。
 
 `Python` · `PyTorch` · `NumPy` · `MATLAB` · `Lean 4` · `LaTeX`
 
