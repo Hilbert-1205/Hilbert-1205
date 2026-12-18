@@ -1,6 +1,6 @@
 # Hilbert-1205
 
-这里记录公开的复现实验与开源贡献，关注 **AI for Science、数值方法** 与 **可复现研究**。
+这里记录公开的复现实验与开源贡献，关注 **AI for Science**。
 
 `Python` · `PyTorch` · `NumPy` · `MATLAB` · `Lean 4` · `LaTeX`
 
